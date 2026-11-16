@@ -1,0 +1,226 @@
+"response","shock","horizon","estimate","lower","upper"
+"Oil production growth (percentage points)","Oil supply disruption",0,-1.30420588664483,-1.32340564851925,-1.269605389386
+"Global activity (index points)","Oil supply disruption",0,0.0904910477032436,-0.263300585371977,0.474691694366243
+"Real oil price (log percent)","Oil supply disruption",0,0.96762094981537,0.717255360210806,1.09645341580842
+"Oil production growth (percentage points)","Aggregate demand",0,0,0,0
+"Global activity (index points)","Aggregate demand",0,13.6712318593883,13.2007316296729,13.8029294215184
+"Real oil price (log percent)","Aggregate demand",0,0.803247036525119,0.608709397842646,1.00063803528682
+"Oil production growth (percentage points)","Oil-specific demand",0,0,0,0
+"Global activity (index points)","Oil-specific demand",0,0,0,0
+"Real oil price (log percent)","Oil-specific demand",0,6.52875594059727,6.36992524016503,6.62516309413614
+"Oil production growth (percentage points)","Oil supply disruption",1,0.115339249370695,0.0047697324996638,0.238219541205412
+"Global activity (index points)","Oil supply disruption",1,1.57041355766279,0.148235233324172,2.85592304410238
+"Real oil price (log percent)","Oil supply disruption",1,1.39644542524371,0.684100130697179,1.92355686301038
+"Oil production growth (percentage points)","Aggregate demand",1,0.0467052938298948,-0.0269814901089171,0.118584820473749
+"Global activity (index points)","Aggregate demand",1,16.0735680717498,14.3293819044169,17.2283872804359
+"Real oil price (log percent)","Aggregate demand",1,2.1595680186773,1.43018356715782,2.84247057944841
+"Oil production growth (percentage points)","Oil-specific demand",1,0.0480105260191682,-0.0870558592876229,0.184970159306133
+"Global activity (index points)","Oil-specific demand",1,2.57342909360627,1.24107108766203,3.84016313669354
+"Real oil price (log percent)","Oil-specific demand",1,9.62422835333232,8.72195545570486,10.3366364821564
+"Oil production growth (percentage points)","Oil supply disruption",2,0.0970569412580406,0.0084780965335832,0.184951234110145
+"Global activity (index points)","Oil supply disruption",2,1.31787787918853,-0.616359203320316,3.09927018364542
+"Real oil price (log percent)","Oil supply disruption",2,1.48355194431183,0.39370517931092,2.42989783909318
+"Oil production growth (percentage points)","Aggregate demand",2,-0.0156190611973125,-0.0920674654874896,0.0611528753953189
+"Global activity (index points)","Aggregate demand",2,14.8678440826857,12.3995771453761,16.6933622460883
+"Real oil price (log percent)","Aggregate demand",2,3.43207514962639,2.18346656232473,4.62944580963249
+"Oil production growth (percentage points)","Oil-specific demand",2,0.171863003354431,0.00876307756202428,0.331059437440914
+"Global activity (index points)","Oil-specific demand",2,4.3195803667903,2.2132360375576,6.18703647636034
+"Real oil price (log percent)","Oil-specific demand",2,9.75592023249038,8.37211918755853,11.1518661085385
+"Oil production growth (percentage points)","Oil supply disruption",3,0.167928528750762,0.0548978817041676,0.282052811200837
+"Global activity (index points)","Oil supply disruption",3,0.691724111078785,-1.39310275826953,2.6765630319102
+"Real oil price (log percent)","Oil supply disruption",3,1.63757298758119,0.253246624596072,2.86580903621477
+"Oil production growth (percentage points)","Aggregate demand",3,0.0845061378019498,-0.00997240598372859,0.180064562449995
+"Global activity (index points)","Aggregate demand",3,15.1248341943627,12.1366817951434,17.3787025386542
+"Real oil price (log percent)","Aggregate demand",3,4.00713963305236,2.46971526752446,5.52929311412249
+"Oil production growth (percentage points)","Oil-specific demand",3,0.0304881265392432,-0.0651698340305366,0.126006250680293
+"Global activity (index points)","Oil-specific demand",3,3.72897964487949,1.2050616631829,5.9819971063557
+"Real oil price (log percent)","Oil-specific demand",3,9.03004196800243,7.28365224442202,10.778673300092
+"Oil production growth (percentage points)","Oil supply disruption",4,0.0393302797976977,-0.0739030345541533,0.148377385528614
+"Global activity (index points)","Oil supply disruption",4,0.720905642490088,-1.53080713469606,2.90985321776128
+"Real oil price (log percent)","Oil supply disruption",4,1.67169029569951,0.166918977632957,3.02623792910066
+"Oil production growth (percentage points)","Aggregate demand",4,0.104336478237041,-0.0106547027403788,0.218540789162081
+"Global activity (index points)","Aggregate demand",4,12.8399127084508,9.51263492090198,15.5609087128972
+"Real oil price (log percent)","Aggregate demand",4,3.90234989194018,2.13214714291435,5.65672465441725
+"Oil production growth (percentage points)","Oil-specific demand",4,0.0277672527085094,-0.0613188913803295,0.116019360701776
+"Global activity (index points)","Oil-specific demand",4,3.42344331190742,0.517149284923015,6.04082770115645
+"Real oil price (log percent)","Oil-specific demand",4,8.06325346028036,6.20867235436719,10.001678719012
+"Oil production growth (percentage points)","Oil supply disruption",5,0.0857848384690663,-0.00938729205599518,0.179709561624506
+"Global activity (index points)","Oil supply disruption",5,1.68876132022559,-0.651696667123703,3.94399834292285
+"Real oil price (log percent)","Oil supply disruption",5,1.87761179784457,0.254050337516436,3.36801444596293
+"Oil production growth (percentage points)","Aggregate demand",5,0.0795122023252185,0.000875775826041598,0.152415335060326
+"Global activity (index points)","Aggregate demand",5,11.4003349024214,7.77655617768882,14.5295759220019
+"Real oil price (log percent)","Aggregate demand",5,3.60176911093089,1.69465673475995,5.47159095532298
+"Oil production growth (percentage points)","Oil-specific demand",5,-0.0513773382559601,-0.126051247124835,0.0234803480523442
+"Global activity (index points)","Oil-specific demand",5,3.83892680592149,0.907820059530745,6.56066231577632
+"Real oil price (log percent)","Oil-specific demand",5,7.43096994396066,5.4430231903362,9.37147570844228
+"Oil production growth (percentage points)","Oil supply disruption",6,-0.0938768889817565,-0.182795549790198,-0.00804425850399826
+"Global activity (index points)","Oil supply disruption",6,1.98606711946069,-0.421483624554355,4.33330832773638
+"Real oil price (log percent)","Oil supply disruption",6,2.08726737311025,0.401042598119215,3.62395083299186
+"Oil production growth (percentage points)","Aggregate demand",6,-0.0533886286457303,-0.132753732232902,0.0225784946922374
+"Global activity (index points)","Aggregate demand",6,9.85040880696424,6.17041575506774,13.1533338401755
+"Real oil price (log percent)","Aggregate demand",6,3.68458941822952,1.64234301008446,5.678319723225
+"Oil production growth (percentage points)","Oil-specific demand",6,0.0266913901992995,-0.0692904107879302,0.119596217688248
+"Global activity (index points)","Oil-specific demand",6,2.90623355963325,-0.0932313297491081,5.74289348658381
+"Real oil price (log percent)","Oil-specific demand",6,6.95805987033539,4.88155655518774,8.91561667752856
+"Oil production growth (percentage points)","Oil supply disruption",7,0.0820217573605622,-0.00714322592579821,0.177040471018183
+"Global activity (index points)","Oil supply disruption",7,2.01501238203652,-0.447604920398629,4.40949838976423
+"Real oil price (log percent)","Oil supply disruption",7,2.11744504221054,0.344256210277879,3.68828097322046
+"Oil production growth (percentage points)","Aggregate demand",7,0.0422778886112246,-0.0560046932955687,0.135370786695047
+"Global activity (index points)","Aggregate demand",7,8.9812515497196,5.23938102809378,12.437616247489
+"Real oil price (log percent)","Aggregate demand",7,3.14917869717135,1.03065854241863,5.26294594066172
+"Oil production growth (percentage points)","Oil-specific demand",7,0.0608952011299038,-0.0507093737646348,0.172524199117704
+"Global activity (index points)","Oil-specific demand",7,2.61989566125961,-0.511247449961434,5.5614562715765
+"Real oil price (log percent)","Oil-specific demand",7,6.90112900059627,4.71928240240535,8.94485054440077
+"Oil production growth (percentage points)","Oil supply disruption",8,-0.0570928749783687,-0.157692775195267,0.0481187337555666
+"Global activity (index points)","Oil supply disruption",8,2.32006385771469,-0.242605023091965,4.65788575306592
+"Real oil price (log percent)","Oil supply disruption",8,2.19658504442088,0.39421916105238,3.77548403772533
+"Oil production growth (percentage points)","Aggregate demand",8,0.0308738325306121,-0.0505933049618026,0.103870531707839
+"Global activity (index points)","Aggregate demand",8,6.64391146751528,2.92517773885283,10.2248542876059
+"Real oil price (log percent)","Aggregate demand",8,3.12695968350213,0.955180640186114,5.23406923019598
+"Oil production growth (percentage points)","Oil-specific demand",8,-0.0316816779031401,-0.109751098213645,0.047257073618565
+"Global activity (index points)","Oil-specific demand",8,2.8524298636043,-0.24016793923378,5.71369891241066
+"Real oil price (log percent)","Oil-specific demand",8,6.83036221224164,4.5777323098701,8.86416591392323
+"Oil production growth (percentage points)","Oil supply disruption",9,-0.11102928307914,-0.190529261060211,-0.0163972815487896
+"Global activity (index points)","Oil supply disruption",9,1.5510236461995,-0.965164789207205,3.90096675771993
+"Real oil price (log percent)","Oil supply disruption",9,2.25736794391368,0.390005293265082,3.90069237174391
+"Oil production growth (percentage points)","Aggregate demand",9,-0.0696799719792147,-0.14836479598288,0.0113422306567052
+"Global activity (index points)","Aggregate demand",9,8.19237052621697,4.4748340328621,11.6183117420016
+"Real oil price (log percent)","Aggregate demand",9,3.18464337514562,0.903282388275121,5.40356984667357
+"Oil production growth (percentage points)","Oil-specific demand",9,0.0323054896317355,-0.0632667865078615,0.123376074856864
+"Global activity (index points)","Oil-specific demand",9,1.77130413681146,-1.32633758523999,4.63853785822546
+"Real oil price (log percent)","Oil-specific demand",9,6.41747595693237,4.12111545639537,8.51413651391355
+"Oil production growth (percentage points)","Oil supply disruption",10,-0.00932904172286017,-0.109017895116783,0.093196718492758
+"Global activity (index points)","Oil supply disruption",10,2.29894249226846,-0.320819486510362,4.78401618379361
+"Real oil price (log percent)","Oil supply disruption",10,2.46312233490557,0.573746217948116,4.13409632634917
+"Oil production growth (percentage points)","Aggregate demand",10,-0.132355378318483,-0.247194371009885,-0.0158182549922938
+"Global activity (index points)","Aggregate demand",10,8.74593776623548,4.88172054193734,12.0443027671986
+"Real oil price (log percent)","Aggregate demand",10,3.34645376138809,1.04095633675529,5.62171310436866
+"Oil production growth (percentage points)","Oil-specific demand",10,0.0331842411152745,-0.0492441175118,0.118771591534147
+"Global activity (index points)","Oil-specific demand",10,0.753335384971579,-2.51948601589844,3.71807439105894
+"Real oil price (log percent)","Oil-specific demand",10,6.25483097441981,3.81391370157175,8.38939012125906
+"Oil production growth (percentage points)","Oil supply disruption",11,0.0846412449852308,-0.030427118139867,0.203205602258231
+"Global activity (index points)","Oil supply disruption",11,2.08416331020949,-0.623063845853265,4.60416475709385
+"Real oil price (log percent)","Oil supply disruption",11,2.50420789581858,0.591220333448162,4.2168872709171
+"Oil production growth (percentage points)","Aggregate demand",11,-0.0671225231843533,-0.142853601651953,0.0173536389865062
+"Global activity (index points)","Aggregate demand",11,9.97850147924014,6.00784939386834,13.1103203547342
+"Real oil price (log percent)","Aggregate demand",11,3.67045837080884,1.32388013683338,5.90790514530118
+"Oil production growth (percentage points)","Oil-specific demand",11,0.0162365619557847,-0.0847906074900516,0.108575895177716
+"Global activity (index points)","Oil-specific demand",11,0.103196985239677,-3.31125397610756,3.05257155374497
+"Real oil price (log percent)","Oil-specific demand",11,6.18576137907274,3.6314668385767,8.29388363467691
+"Oil production growth (percentage points)","Oil supply disruption",12,-0.128798489541424,-0.235547649146172,0.0277097097897958
+"Global activity (index points)","Oil supply disruption",12,2.27750086600539,-0.443395857026872,4.81199642028535
+"Real oil price (log percent)","Oil supply disruption",12,1.97875639022227,-0.0401845136951093,3.67931929084173
+"Oil production growth (percentage points)","Aggregate demand",12,0.0123656831664928,-0.0705578284328893,0.0996873196639049
+"Global activity (index points)","Aggregate demand",12,10.3794806371686,6.02964247775427,13.0458161617326
+"Real oil price (log percent)","Aggregate demand",12,3.57034656161177,1.10231638369839,5.79060566145598
+"Oil production growth (percentage points)","Oil-specific demand",12,0.071985068963871,-0.0209356021379498,0.161792583588614
+"Global activity (index points)","Oil-specific demand",12,-0.0974706450746602,-3.40313659104297,2.85482768051827
+"Real oil price (log percent)","Oil-specific demand",12,5.91681326599281,3.14683240398144,7.88605724536388
+"Oil production growth (percentage points)","Oil supply disruption",13,0.0560960137817452,-0.0301400375876543,0.135831116985066
+"Global activity (index points)","Oil supply disruption",13,2.6094750880409,-0.195673688017556,5.11964942458435
+"Real oil price (log percent)","Oil supply disruption",13,1.87405036719682,-0.197431223849266,3.63152090626838
+"Oil production growth (percentage points)","Aggregate demand",13,0.0123525945199137,-0.0684791887533812,0.0868198432439927
+"Global activity (index points)","Aggregate demand",13,8.70865336334744,4.29207052689663,11.4087601304628
+"Real oil price (log percent)","Aggregate demand",13,3.88322239963045,1.39793273629689,6.10767305247414
+"Oil production growth (percentage points)","Oil-specific demand",13,-0.00488380869371217,-0.0940402435786476,0.0785406529781572
+"Global activity (index points)","Oil-specific demand",13,-0.572458368331636,-3.96599215875328,2.41353821460436
+"Real oil price (log percent)","Oil-specific demand",13,5.48208627280858,2.64820840895352,7.37343513993174
+"Oil production growth (percentage points)","Oil supply disruption",14,0.0665863107548622,-0.0311023369493305,0.15044687829157
+"Global activity (index points)","Oil supply disruption",14,2.2336372902758,-0.493392235280018,4.74113653009581
+"Real oil price (log percent)","Oil supply disruption",14,1.72117650130782,-0.377268321546493,3.44171207322971
+"Oil production growth (percentage points)","Aggregate demand",14,-0.0386917855838014,-0.117329949603445,0.0429114845061274
+"Global activity (index points)","Aggregate demand",14,7.98459961225634,3.66705908480951,10.9075277426352
+"Real oil price (log percent)","Aggregate demand",14,3.85530065385479,1.24381615666407,6.06641146092505
+"Oil production growth (percentage points)","Oil-specific demand",14,-0.083812352813541,-0.16455968435546,-0.00906795293751728
+"Global activity (index points)","Oil-specific demand",14,0.345222151936923,-3.16947361920143,3.4265433427207
+"Real oil price (log percent)","Oil-specific demand",14,4.77991029630194,1.94400630073511,6.71382708329163
+"Oil production growth (percentage points)","Oil supply disruption",15,-0.125998367482421,-0.271772632290005,0.0228435138968136
+"Global activity (index points)","Oil supply disruption",15,2.26803698560674,-0.459740624840706,4.76597506474334
+"Real oil price (log percent)","Oil supply disruption",15,1.60809417595422,-0.496838747439272,3.32537617778038
+"Oil production growth (percentage points)","Aggregate demand",15,0.0237270188452039,-0.0926498959340928,0.140999570880976
+"Global activity (index points)","Aggregate demand",15,7.2933892473899,2.82358981935241,10.1755531069581
+"Real oil price (log percent)","Aggregate demand",15,3.11833807214858,0.381633680261493,5.43378900644244
+"Oil production growth (percentage points)","Oil-specific demand",15,-0.0904761757706806,-0.169866355310274,-0.010603735144073
+"Global activity (index points)","Oil-specific demand",15,0.114349680020504,-3.31564385321489,3.33548504662498
+"Real oil price (log percent)","Oil-specific demand",15,4.35728532024525,1.52487802274834,6.22333329626492
+"Oil production growth (percentage points)","Oil supply disruption",16,0.0819839559441694,-0.034146422548525,0.192351717275546
+"Global activity (index points)","Oil supply disruption",16,2.20413043426158,-0.506811526507394,4.72126341070691
+"Real oil price (log percent)","Oil supply disruption",16,1.72297010634386,-0.409809023288725,3.46044925807333
+"Oil production growth (percentage points)","Aggregate demand",16,0.0222434211585862,-0.0584394453789952,0.0916252527721621
+"Global activity (index points)","Aggregate demand",16,5.63893954928818,1.15379257247909,8.61520374557566
+"Real oil price (log percent)","Aggregate demand",16,2.71587390057026,-0.0290991904257124,5.0829019153333
+"Oil production growth (percentage points)","Oil-specific demand",16,-0.0540191409714563,-0.166473326432763,0.0622786861607691
+"Global activity (index points)","Oil-specific demand",16,-0.405789139688329,-3.82421047922781,2.68004718853964
+"Real oil price (log percent)","Oil-specific demand",16,4.26686495392649,1.41289238155632,6.24726250787528
+"Oil production growth (percentage points)","Oil supply disruption",17,0.0121095541135483,-0.0773701563175708,0.103311326316012
+"Global activity (index points)","Oil supply disruption",17,2.26610051980189,-0.537329124872628,4.72724260907868
+"Real oil price (log percent)","Oil supply disruption",17,1.73589994635775,-0.456650171047485,3.48382135413893
+"Oil production growth (percentage points)","Aggregate demand",17,-0.118215351676311,-0.213476392774454,-0.022375562607721
+"Global activity (index points)","Aggregate demand",17,3.97887328562273,-0.354533364136403,7.08938075352586
+"Real oil price (log percent)","Aggregate demand",17,3.1250880516647,0.366295976855758,5.50005303324943
+"Oil production growth (percentage points)","Oil-specific demand",17,-0.0522069690711877,-0.15283108752251,0.0427319867129563
+"Global activity (index points)","Oil-specific demand",17,-0.425511575761211,-4.00643220824243,2.72066260206429
+"Real oil price (log percent)","Oil-specific demand",17,4.44737609293793,1.61713908681312,6.46880746550831
+"Oil production growth (percentage points)","Oil supply disruption",18,-0.0479007165863846,-0.146095307600783,0.0599719944713168
+"Global activity (index points)","Oil supply disruption",18,1.32873695421974,-1.54970719115738,3.96566354349475
+"Real oil price (log percent)","Oil supply disruption",18,1.58716974794102,-0.709654469425794,3.39573555878641
+"Oil production growth (percentage points)","Aggregate demand",18,0.0414766164583789,-0.0499289942083335,0.142222117691615
+"Global activity (index points)","Aggregate demand",18,2.70206511890914,-1.42509941822729,5.8257386565853
+"Real oil price (log percent)","Aggregate demand",18,3.46417098602811,0.685620374852754,5.80881868586443
+"Oil production growth (percentage points)","Oil-specific demand",18,0.0778410649702906,-0.0126602104556948,0.1637839763725
+"Global activity (index points)","Oil-specific demand",18,-1.35961441584598,-4.86644412017387,1.77467751494666
+"Real oil price (log percent)","Oil-specific demand",18,4.05748080239857,1.16671994765818,6.11834667663375
+"Oil production growth (percentage points)","Oil supply disruption",19,-0.0197520258749853,-0.116069072558041,0.0765256321449441
+"Global activity (index points)","Oil supply disruption",19,1.05055276682662,-1.89628611434755,3.65253654668822
+"Real oil price (log percent)","Oil supply disruption",19,1.69599505189719,-0.602828164357288,3.50418854703493
+"Oil production growth (percentage points)","Aggregate demand",19,-0.0638460843371081,-0.145190074941977,0.0212260482336995
+"Global activity (index points)","Aggregate demand",19,2.53882666295827,-1.39887463368502,5.61575211781326
+"Real oil price (log percent)","Aggregate demand",19,3.99283088273604,1.25246125577622,6.3812154733972
+"Oil production growth (percentage points)","Oil-specific demand",19,-0.0538228040315984,-0.133305810591537,0.0214336469098131
+"Global activity (index points)","Oil-specific demand",19,-1.7265519446572,-5.3059358035414,1.51430840897181
+"Real oil price (log percent)","Oil-specific demand",19,3.53222311117566,0.673464018638694,5.6033042593723
+"Oil production growth (percentage points)","Oil supply disruption",20,0.0680622666891713,-0.0164449855784329,0.151793991635139
+"Global activity (index points)","Oil supply disruption",20,0.671588386307393,-2.29108206898899,3.34800136896837
+"Real oil price (log percent)","Oil supply disruption",20,2.02946795137501,-0.266108113359675,3.88798673235703
+"Oil production growth (percentage points)","Aggregate demand",20,0.0674997917830581,-0.0208671255940043,0.155846959722913
+"Global activity (index points)","Aggregate demand",20,2.81087151301658,-0.996258048835347,5.81881258439818
+"Real oil price (log percent)","Aggregate demand",20,3.94602672563405,1.25053043013913,6.34565622781057
+"Oil production growth (percentage points)","Oil-specific demand",20,0.00279899993859527,-0.0777237075555639,0.0870703070205474
+"Global activity (index points)","Oil-specific demand",20,-2.56126513655926,-6.24490490568889,0.666222096825417
+"Real oil price (log percent)","Oil-specific demand",20,3.95459262833861,1.02898873044166,6.13164419560098
+"Oil production growth (percentage points)","Oil supply disruption",21,-0.0185496142467856,-0.097948874526958,0.0693634215317665
+"Global activity (index points)","Oil supply disruption",21,0.69800729929102,-2.26893807365059,3.39073346822296
+"Real oil price (log percent)","Oil supply disruption",21,2.12569488145228,-0.213994174458244,4.03138095917668
+"Oil production growth (percentage points)","Aggregate demand",21,-0.0582391098823968,-0.127863432431017,0.0256577940471965
+"Global activity (index points)","Aggregate demand",21,3.2923409909282,-0.687674744361915,6.31256184679935
+"Real oil price (log percent)","Aggregate demand",21,3.86298961794548,1.13918988899204,6.27555619450009
+"Oil production growth (percentage points)","Oil-specific demand",21,0.05747701352636,-0.0311943686728437,0.138086571946324
+"Global activity (index points)","Oil-specific demand",21,-2.20409691468407,-5.79210688177662,1.02337950431194
+"Real oil price (log percent)","Oil-specific demand",21,4.09021916965932,1.13570975689568,6.20211108821661
+"Oil production growth (percentage points)","Oil supply disruption",22,0.0447854714628256,-0.0444894653709084,0.122788947243792
+"Global activity (index points)","Oil supply disruption",22,1.13513404069476,-1.87258792423587,3.74161334032071
+"Real oil price (log percent)","Oil supply disruption",22,2.12830186008421,-0.22046902260271,4.09010824185254
+"Oil production growth (percentage points)","Aggregate demand",22,-0.0253764063814701,-0.106048241228998,0.0685734716545486
+"Global activity (index points)","Aggregate demand",22,3.06944265445995,-0.845882269707367,6.05489160128858
+"Real oil price (log percent)","Aggregate demand",22,3.93755046969555,1.1452561380939,6.35177696555237
+"Oil production growth (percentage points)","Oil-specific demand",22,-0.0361240204504721,-0.115449374346121,0.040488633554392
+"Global activity (index points)","Oil-specific demand",22,-1.7251396243913,-5.42510177700177,1.48213808552399
+"Real oil price (log percent)","Oil-specific demand",22,4.28822366304735,1.36551526577562,6.41595083654572
+"Oil production growth (percentage points)","Oil supply disruption",23,0.042273281341208,-0.0584688825682541,0.122667824072598
+"Global activity (index points)","Oil supply disruption",23,0.668016461839928,-2.23067275284723,3.21342593152256
+"Real oil price (log percent)","Oil supply disruption",23,1.88980599192044,-0.438027327879478,3.78244538771121
+"Oil production growth (percentage points)","Aggregate demand",23,-0.0386983836475852,-0.114185615546727,0.0436796514485132
+"Global activity (index points)","Aggregate demand",23,2.83874548298516,-1.11283700939432,5.80708610440027
+"Real oil price (log percent)","Aggregate demand",23,4.11193273875109,1.36539512705888,6.44916531751712
+"Oil production growth (percentage points)","Oil-specific demand",23,-0.0418768547441794,-0.118279260016956,0.0314767345236361
+"Global activity (index points)","Oil-specific demand",23,-1.8954333114851,-5.54695813296015,1.27832463423851
+"Real oil price (log percent)","Oil-specific demand",23,3.78044065154353,0.838240552110735,5.937901177058
+"Oil production growth (percentage points)","Oil supply disruption",24,-0.00927885388128983,-0.0724464555007828,0.10166783344519
+"Global activity (index points)","Oil supply disruption",24,1.29446347635144,-1.54793573480077,3.87412631273747
+"Real oil price (log percent)","Oil supply disruption",24,1.85910460916395,-0.433080431915017,3.82074622668416
+"Oil production growth (percentage points)","Aggregate demand",24,0.000117546218996565,-0.0638460570310022,0.0655165928064908
+"Global activity (index points)","Aggregate demand",24,3.5449124320634,-0.467720229740708,6.17846177305595
+"Real oil price (log percent)","Aggregate demand",24,3.89780232657366,1.18762885257309,6.20904460052183
+"Oil production growth (percentage points)","Oil-specific demand",24,-0.0234093045756303,-0.0824152218206571,0.0353808665325841
+"Global activity (index points)","Oil-specific demand",24,-2.05040296459532,-5.65556503895337,0.938423255985596
+"Real oil price (log percent)","Oil-specific demand",24,3.26107860099502,0.215536641241185,5.40234581582853

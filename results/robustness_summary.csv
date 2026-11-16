@@ -1,0 +1,10 @@
+"specification","shock","countries","impact_negative","impact_significant_negative","impact_significant_positive","group_differences_p_below_10pct","group_differences_after_BH"
+"A Baseline","supply",12,12,10,0,7,0
+"A Baseline","aggregate",12,4,0,1,3,0
+"A Baseline","specific",12,1,0,0,3,0
+"B Excluding COVID","supply",12,5,3,0,0,0
+"B Excluding COVID","aggregate",12,4,1,1,3,0
+"B Excluding COVID","specific",12,2,0,5,5,0
+"C Pre-COVID","supply",12,6,2,1,5,0
+"C Pre-COVID","aggregate",12,3,1,5,5,0
+"C Pre-COVID","specific",12,3,1,8,3,0

@@ -1,0 +1,5 @@
+"test","statistic","asymptotic_p","wild_bootstrap_p"
+"Max. root of companion matrix",0.985135862891855,NA,NA
+"Portmanteau (36 lags)",161.786084541602,0.000623619934952524,0.0925
+"Breusch-Godfrey (24 lags)",263.050665863945,0.0158146613138531,0.408
+"Multivariate ARCH (5 lags)",623.04511563552,0,NA
